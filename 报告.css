@@ -62,6 +62,17 @@ code { font-family: Consolas, ui-monospace, monospace; overflow-wrap: anywhere; 
 pre { overflow: auto; margin: 10px 0 0; padding: 12px; border-radius: 7px; background: #142b2d; color: #e2f9ed; font-size: .86rem; }
 summary { cursor: pointer; color: var(--green); font-weight: 700; margin-top: 9px; }
 .note { padding: 10px 14px; border-left: 3px solid #75bca1; background: #edf7f1; margin-top: 13px; }
+.chapter-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+.source-library { margin-top: 25px; padding: clamp(14px, 3vw, 24px); background: #f2f7f4; border: 1px solid var(--line); border-radius: 12px; scroll-margin-top: 20px; }
+.source-library > h3 { margin-top: 0; }
+.source-group { margin-top: 17px; }
+.source-group h4 { margin: 0 0 7px; font-size: 1rem; }
+.source-file { background: white; border: 1px solid var(--line); border-radius: 8px; margin-top: 5px; }
+.source-file summary { margin: 0; padding: 8px 11px; overflow-wrap: anywhere; }
+.source-file summary:hover { background: #ecf7f0; }
+.source-label { color: var(--muted); font-size: .85em; font-weight: 500; margin-left: .6em; }
+.source-file pre { margin: 0 8px 8px; max-height: 26rem; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.55; tab-size: 4; }
+.source-file pre:focus-visible { outline: 3px solid #31a989; outline-offset: 2px; }
 .table-scroll { overflow-x: auto; margin: 16px 0 20px; }
 table { width: 100%; border-collapse: collapse; text-align: left; background: white; }
 th, td { padding: 12px 14px; border-bottom: 1px solid var(--line); }
