@@ -1,0 +1,104 @@
+/* 电子商务实践网站 通用样式表 —— 简单 div 布局 */
+* { margin: 0; padding: 0; }
+body {
+    font-family: "Microsoft YaHei", Arial, sans-serif;
+    font-size: 14px;
+    color: #333333;
+    background: #f2f5f9;
+    line-height: 1.7;
+}
+a { color: inherit; text-decoration: none; }
+#container {
+    width: 1000px;
+    margin: 0 auto;
+    background: #ffffff;
+    min-height: 100vh;
+    box-shadow: 0 0 14px rgba(47, 93, 140, 0.08);
+}
+#header {
+    padding: 14px 28px;
+    border-bottom: 2px solid #2f5d8c;
+    background: #ffffff;
+    overflow: hidden;
+}
+.logo { float: left; font-size: 22px; font-weight: bold; color: #2f5d8c; }
+.logo small { display: block; font-size: 12px; font-weight: normal; color: #7b8b9c; }
+.search-box { float: right; margin-top: 8px; }
+.search-box input {
+    width: 220px; padding: 7px 10px;
+    border: 1px solid #ccd6e2; border-radius: 4px 0 0 4px; outline: none;
+}
+.search-box button {
+    padding: 7px 16px; border: 0; background: #2f5d8c; color: #ffffff;
+    border-radius: 0 4px 4px 0; cursor: pointer;
+}
+#nav { background: #2f5d8c; padding: 0 28px; }
+#nav a { display: inline-block; padding: 10px 22px; color: #ffffff; }
+#nav a:hover { background: #24496e; }
+.cart-badge { background: #d9534f; border-radius: 10px; padding: 1px 7px; font-size: 12px; margin-left: 4px; }
+#main { padding: 24px 28px 36px; min-height: 560px; }
+.banner {
+    background: #2f5d8c; color: #ffffff;
+    border-radius: 6px; padding: 40px; margin-bottom: 8px;
+}
+.banner h1 { font-size: 30px; margin-bottom: 10px; }
+.banner p { color: #dbe8f4; margin-bottom: 18px; }
+.banner a { display: inline-block; background: #ffffff; color: #2f5d8c; padding: 8px 22px; border-radius: 4px; font-weight: bold; }
+.section-title { font-size: 18px; color: #2f5d8c; border-left: 4px solid #2f5d8c; padding-left: 10px; margin: 26px 0 14px; }
+.cat-list { list-style: none; overflow: hidden; }
+.cat-list li { float: left; margin: 0 10px 10px 0; }
+.cat-list a { display: block; background: #eef3f8; color: #2f5d8c; padding: 8px 18px; border-radius: 4px; }
+.cat-list a:hover { background: #dce8f4; }
+.clear { clear: both; }
+.product-grid { overflow: hidden; }
+.product-card {
+    float: left; width: 296px; margin: 0 15px 15px 0;
+    border: 1px solid #e2e8f0; border-radius: 6px; overflow: hidden; background: #ffffff;
+}
+.product-card:nth-child(3n) { margin-right: 0; }
+.thumb {
+    height: 108px; color: #ffffff; font-size: 26px; font-weight: bold;
+    display: flex; align-items: center; justify-content: center;
+}
+.card-body { padding: 12px 14px; }
+.card-body h3 { font-size: 16px; margin-bottom: 4px; }
+.card-body .desc { color: #71808f; font-size: 13px; min-height: 44px; }
+.card-body .price { color: #d9534f; font-size: 18px; font-weight: bold; margin: 6px 0; }
+.btn {
+    display: inline-block; background: #2f5d8c; color: #ffffff;
+    border: 0; border-radius: 4px; padding: 6px 14px; cursor: pointer; font-size: 13px;
+}
+.btn:hover { background: #24496e; }
+.btn-light { background: #eef3f8; color: #2f5d8c; }
+.btn-light:hover { background: #dce8f4; }
+.detail-layout { overflow: hidden; }
+.detail-thumb {
+    float: left; width: 330px; height: 260px; border-radius: 6px;
+    color: #ffffff; font-size: 40px; font-weight: bold;
+    display: flex; align-items: center; justify-content: center;
+}
+.detail-info { float: right; width: 580px; }
+.detail-info h2 { font-size: 24px; margin-bottom: 12px; }
+.detail-info .price { color: #d9534f; font-size: 28px; font-weight: bold; margin: 10px 0; }
+.meta { background: #f7f9fc; border: 1px solid #e3e9f1; padding: 14px 18px; border-radius: 4px; margin-top: 14px; }
+.meta li { margin-bottom: 6px; list-style: none; }
+.toolbar { margin-bottom: 16px; }
+.toolbar button { margin-right: 8px; padding: 6px 14px; border: 1px solid #ccd6e2; background: #ffffff; border-radius: 4px; cursor: pointer; color: #2f5d8c; }
+.toolbar button.active { background: #2f5d8c; color: #ffffff; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { border: 1px solid #dce3ec; padding: 9px 12px; text-align: left; }
+th { background: #eef3f8; color: #2f5d8c; }
+form { max-width: 620px; }
+form label { display: block; margin-top: 14px; font-weight: bold; color: #1f4a73; }
+form input, form select, form textarea {
+    width: 100%; padding: 9px; border: 1px solid #ccd6e2; border-radius: 4px;
+    margin-top: 6px; font-family: inherit; font-size: 14px;
+}
+form textarea { height: 90px; }
+form .btn { margin-top: 18px; padding: 9px 28px; }
+.notice { background: #fff7e6; border: 1px solid #f5d9a8; color: #8a5a10; padding: 12px 16px; border-radius: 4px; }
+#footer { text-align: center; padding: 18px; background: #f7f9fc; color: #77889a; border-top: 1px solid #e2e8f0; font-size: 12px; }
+#toast {
+    position: fixed; right: 24px; bottom: 24px; background: #333333; color: #ffffff;
+    padding: 10px 18px; border-radius: 4px; display: none; z-index: 99;
+}

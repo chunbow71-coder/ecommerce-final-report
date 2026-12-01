@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>首页 - 邻里闲置</title>
+<meta name="description" content="邻里闲置：首页 · 分类 · 发布 · 消息 · 我的，面向社区居民的闲置物品信息发布平台，支持分类筛选、收藏与留言联系">
+<meta name="keywords" content="邻里闲置,首页 · 分类 · 发布 · 消息 · 我的,电子商务,实践项目">
+<link rel="canonical" href="http://www.example.com/index.html">
+<link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+<div id="container">
+  <div id="header">
+    <div class="logo">邻里闲置<small>首页 · 分类 · 发布 · 消息 · 我的</small></div>
+    <div class="search-box"><input id="keyword" type="text" placeholder="输入关键词搜索"><button id="searchBtn" type="button">搜索</button></div>
+    <div class="clear"></div>
+  </div>
+  <div id="nav"><a href="index.html">首页<span class="cart-badge" id="cartCount">0</span></a>
+<a href="list.html">附近闲置</a>
+<a href="publish.html">发布闲置</a>
+<a href="detail.html">商品详情</a></div>
+  <div id="main">
+    <div class="banner">
+      <h1>闲置不浪费，好物找邻居</h1>
+      <p>面向社区居民的闲置物品信息发布平台，支持分类筛选、收藏与留言联系</p>
+      <a href="list.html">立即浏览 →</a>
+    </div>
+    <h2 class="section-title">分类导航</h2>
+    <ul class="cat-list">
+      <li><a href="list.html?cat=家电">家电</a></li>
+      <li><a href="list.html?cat=家具">家具</a></li>
+      <li><a href="list.html?cat=母婴">母婴</a></li>
+      <li><a href="list.html?cat=数码">数码</a></li>
+      <li><a href="list.html?cat=图书">图书</a></li>
+    </ul>
+    <div class="clear"></div>
+    <h2 class="section-title">热门推荐 / 项目列表</h2>
+    <div class="product-grid">
+    <div class="product-card" data-cat="家电" data-name="九成新微波炉">
+      <div class="thumb" style="background:#4a90d9">家</div>
+      <div class="card-body">
+        <h3>九成新微波炉</h3>
+        <p class="desc">功能正常，配件齐全，自提优先</p>
+        <p class="price">￥120</p>
+        <a class="btn" href="detail.html?id=1">查看详情</a>
+        <button class="btn btn-light add-cart" type="button">加入购物车</button>
+      </div>
+    </div>
+    <div class="product-card" data-cat="家具" data-name="实木书桌">
+      <div class="thumb" style="background:#8b6b4a">家</div>
+      <div class="card-body">
+        <h3>实木书桌</h3>
+        <p class="desc">1.2米实木，稳固无划痕</p>
+        <p class="price">￥180</p>
+        <a class="btn" href="detail.html?id=2">查看详情</a>
+        <button class="btn btn-light add-cart" type="button">加入购物车</button>
+      </div>
+    </div>
+    <div class="product-card" data-cat="母婴" data-name="婴儿推车">
+      <div class="thumb" style="background:#d47b9c">母</div>
+      <div class="card-body">
+        <h3>婴儿推车</h3>
+        <p class="desc">可折叠，轮子顺滑，已消毒</p>
+        <p class="price">￥260</p>
+        <a class="btn" href="detail.html?id=3">查看详情</a>
+        <button class="btn btn-light add-cart" type="button">加入购物车</button>
+      </div>
+    </div>
+    <div class="product-card" data-cat="数码" data-name="iPad 平板">
+      <div class="thumb" style="background:#5a6b7c">数</div>
+      <div class="card-body">
+        <h3>iPad 平板</h3>
+        <p class="desc">64G WiFi版，电池健康良好</p>
+        <p class="price">￥1500</p>
+        <a class="btn" href="detail.html?id=4">查看详情</a>
+        <button class="btn btn-light add-cart" type="button">加入购物车</button>
+      </div>
+    </div>
+    <div class="product-card" data-cat="图书" data-name="儿童绘本套装">
+      <div class="thumb" style="background:#5a9e5a">图</div>
+      <div class="card-body">
+        <h3>儿童绘本套装</h3>
+        <p class="desc">20册合售，八成新无缺页</p>
+        <p class="price">￥40</p>
+        <a class="btn" href="detail.html?id=5">查看详情</a>
+        <button class="btn btn-light add-cart" type="button">加入购物车</button>
+      </div>
+    </div>
+    <div class="product-card" data-cat="家电" data-name="落地电风扇">
+      <div class="thumb" style="background:#6aa0b8">家</div>
+      <div class="card-body">
+        <h3>落地电风扇</h3>
+        <p class="desc">三档风速，正常转动</p>
+        <p class="price">￥45</p>
+        <a class="btn" href="detail.html?id=6">查看详情</a>
+        <button class="btn btn-light add-cart" type="button">加入购物车</button>
+      </div>
+    </div>
+    </div>
+    <div class="clear"></div>
+  </div>
+  <div id="footer">南昌理工学院经济管理系 · 《电子商务网站建设与规划》课内实践 · 邻里闲置</div>
+</div>
+<div id="toast"></div>
+<script type="text/javascript" src="js/data.js"></script>
+<script type="text/javascript" src="js/main.js"></script>
+</body>
+</html>

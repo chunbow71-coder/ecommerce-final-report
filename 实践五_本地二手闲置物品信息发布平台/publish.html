@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>发布闲置物品 - 邻里闲置</title>
+<meta name="description" content="邻里闲置：首页 · 分类 · 发布 · 消息 · 我的，面向社区居民的闲置物品信息发布平台，支持分类筛选、收藏与留言联系">
+<meta name="keywords" content="邻里闲置,首页 · 分类 · 发布 · 消息 · 我的,电子商务,实践项目">
+<link rel="canonical" href="http://www.example.com/publish.html">
+<link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+<div id="container">
+  <div id="header">
+    <div class="logo">邻里闲置<small>首页 · 分类 · 发布 · 消息 · 我的</small></div>
+    <div class="search-box"><input id="keyword" type="text" placeholder="输入关键词搜索"><button id="searchBtn" type="button">搜索</button></div>
+    <div class="clear"></div>
+  </div>
+  <div id="nav"><a href="index.html">首页<span class="cart-badge" id="cartCount">0</span></a>
+<a href="list.html">附近闲置</a>
+<a href="publish.html">发布闲置</a>
+<a href="detail.html">商品详情</a></div>
+  <div id="main">
+<h2 class="section-title">发布闲置物品</h2><p class="notice">填写标题、分类、地区与成色，上传图片后提交审核</p>    <form id="publishForm">
+      <label>标题</label><input type="text" name="title" placeholder="例如：九成新高等数学教材">
+      <label>分类</label><select name="cat"><option>公共课教材</option><option>专业课教材</option><option>考研资料</option><option>课外读物</option><option>家电</option><option>家具</option><option>数码</option></select>
+      <label>描述</label><textarea name="desc" placeholder="描述物品成色、交易方式等"></textarea>
+      <label>地区</label><input type="text" name="area" placeholder="例如：第三食堂门口">
+      <label>价格（元）</label><input type="text" name="price" placeholder="例如：25">
+      <label>成色</label><select name="condition"><option>全新</option><option>九成新</option><option>八成新</option><option>七成新及以下</option></select>
+      <label>图片</label><input type="file" name="image" accept="image/*">
+      <button class="btn" type="submit">提交发布</button>
+    </form>
+  </div>
+  <div id="footer">南昌理工学院经济管理系 · 《电子商务网站建设与规划》课内实践 · 邻里闲置</div>
+</div>
+<div id="toast"></div>
+<script type="text/javascript" src="js/data.js"></script>
+<script type="text/javascript" src="js/main.js"></script>
+</body>
+</html>
